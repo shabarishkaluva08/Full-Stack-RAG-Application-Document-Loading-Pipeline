@@ -82,20 +82,6 @@ def rag_system():
 
 ragchain = rag_system()
 
-if __name__ =="__main__":
-
-       # Test query that should trigger your template fallback rule
-            off_topic_query = "explain about the iran war"
-            
-            try:
-                # Run the full chain assembly line
-                final_answer = ragchain.invoke(off_topic_query)
-                print("\n=== GEMINI ANSWER ===")
-                print(final_answer)
-                print("=====================\n")
-            except Exception as e:
-                print(f"Chain execution stopped by error: {e}")
-    
 
         
      
