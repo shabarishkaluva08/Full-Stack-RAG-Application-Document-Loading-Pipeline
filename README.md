@@ -71,6 +71,19 @@ Boot up your high-concurrency multi-threaded web application layer:
 ```bash
 streamlit run app.py
 ```
+### Streamlit Interface 
+
+<img width="1257" height="777" alt="image" src="https://github.com/user-attachments/assets/9a936b02-fb71-4efa-a643-04fcc773bba7" />
+
+
+## RETRIVALS BASED ON THE PROMPT
+ ### RELATED PROMPT 
+ <img width="1056" height="833" alt="image" src="https://github.com/user-attachments/assets/f3222113-088d-41af-8176-51f294e6f30c" />
+
+### UNRELATED PROMPT
+
+<img width="1104" height="663" alt="image" src="https://github.com/user-attachments/assets/446ef257-0f08-402b-9e0f-84fb33d123e6" />
+
 
 ---
 
